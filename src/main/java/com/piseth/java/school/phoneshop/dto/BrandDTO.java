@@ -9,4 +9,4 @@ public class BrandDTO {
 }
 
 
-// DTO mean API show or response only data that we want to show not the sensitive data
+// DTO mean API show or response only data that we want to show not the sensitive data(API Object)
