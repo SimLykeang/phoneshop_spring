@@ -16,11 +16,14 @@ import com.piseth.java.school.phoneshop.service.util.pageUtil;
 import com.piseth.java.school.phoneshop.spec.BrandFilter;
 import com.piseth.java.school.phoneshop.spec.BrandSpec;
 
+import lombok.RequiredArgsConstructor;
+
 @Service
+@RequiredArgsConstructor
 public class BrandServiceImpl implements BrandService {
 
 	@Autowired
-	private BrandRepository brandRepository;
+	private final BrandRepository brandRepository;
 
 	@Override
 	public Brand create(Brand brand) {

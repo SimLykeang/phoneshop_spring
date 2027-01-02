@@ -23,8 +23,8 @@ public class Brand {
 // NOTE: 
 // When we use @Data from lombok mean lombok will automatically generates getter, setter, toString() method ......
 // When Spring Boot starts, JPA/Hibernate sees @Entity and treats that class as a database table. so it mean use for database table
-// @Id mean 
-// @GeneratedValue mean
+// @Id mean This tells JPA that id is the Primary Key (PK) of the table.
+// @GeneratedValue mean This tells the database to automatically generate the ID when inserting a new record.
 
 
 
